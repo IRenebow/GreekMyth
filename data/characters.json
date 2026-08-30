@@ -48,5 +48,55 @@
     "symbols": ["Harpe (the one he used to castrate his daddy)", "grain"],
     "img": "images/characters/cronus.jpeg",
     "stories": ["castration of Uranus", "Cronus devouring his children", "the titanomachy"]
+  },
+  "poseidon": {
+    "name": "Poseidon",
+    "roman_name": "Neptune",
+    "title": "God of the Sea",
+    "domains": ["Sea", "Earthquakes", "Horses"],
+    "parents": ["cronus", "rhea"],
+    "symbols": ["Trident", "Horse", "Dolphin"],
+    "img": "images/characters/poseidon.jpeg",
+    "stories": ["the titanomachy", "odyssey", "contest for Athens", "the minotaur"]
+  },
+  "hades": {
+    "name": "Hades",
+    "roman_name": "Pluto",
+    "title": "God of the Underworld",
+    "domains": ["Underworld", "Death", "Wealth"],
+    "parents": ["cronus", "rhea"],
+    "symbols": ["Bident", "Cerberus", "Helm of Darkness", "Pomegranate"],
+    "img": "images/characters/hades.jpeg",
+    "stories": ["the titanomachy", "abduction of Persephone", "Orpheus and Eurydice", "Heracles and Cerberus"]
+  },
+  "hera": {
+    "name": "Hera",
+    "roman_name": "Juno",
+    "title": "Queen of the Olympians",
+    "domains": ["Marriage", "Women", "Childbirth"],
+    "parents": ["cronus", "rhea"],
+    "symbols": ["Peacock", "Crown", "Pomegranate", "Cow"],
+    "img": "images/characters/hera.jpeg",
+    "stories": ["the titanomachy", "Heracles", "the judgment of Paris", "the Trojan War"]
+  },
+  "uranus": {
+    "name": "Uranus",
+    "roman_name": "Caelus",
+    "title": "Primordial God of the Sky",
+    "domains": ["Sky", "Heavens"],
+    "parents": ["gaia"],
+    "symbols": ["Sky"],
+    "img": "images/characters/uranus.jpeg",
+    "stories": ["the creation", "castration of Uranus", "birth of the Titans"]
+  },
+  "aphrodite": {
+    "name": "Aphrodite",
+    "roman_name": "Venus",
+    "title": "Goddess of Love and Beauty",
+    "domains": ["Love", "Beauty", "Desire"],
+    "parents": ["uranus"],
+    "symbols": ["Dove", "Rose", "Swan", "Scallop shell"],
+    "img": "images/characters/aphrodite.jpeg",
+    "stories": ["birth of Aphrodite", "the judgment of Paris", "Aphrodite and Ares", "Adonis"]
   }
 }
